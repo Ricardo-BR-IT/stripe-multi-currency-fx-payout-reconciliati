@@ -1,0 +1,28 @@
+{
+  "slug": "stripe-multi-currency-fx-payout-reconciliati",
+  "name": "Stripe Multi-Currency FX Payout Reconciliation Engine",
+  "platform": "stripe",
+  "niche": "Stripe App Marketplace • Global Treasury & FX Settlement",
+  "pitch_summary": "Automates multi-currency payout reconciliation by matching Stripe balance transactions against bank deposits, computing exact FX conversion spreads, intermediary wire fees, and rounding discrepancies to reconcile books instantly.",
+  "price_display": "$149/mo + 0.05% of reconciled payout volume",
+  "actions": [
+    "fetch_payout_batches",
+    "calculate_fx_variance",
+    "reconcile_bank_ledger"
+  ],
+  "sample_payload": {
+    "payout_id": "po_1NxdK22eZvKYlo2C8K123456",
+    "destination_currency": "EUR",
+    "source_currency": "USD",
+    "stripe_exchange_rate": 0.9234,
+    "bank_received_amount": 92340.0,
+    "gross_payout_amount": 100000.0,
+    "tolerance_threshold_pct": 0.05
+  },
+  "scopes": [
+    "read_only",
+    "support_read_write",
+    "balances_read"
+  ],
+  "payment_url": "https://buy.stripe.com/3cI9AV7c53lU5C49sf9MZ2C"
+}
